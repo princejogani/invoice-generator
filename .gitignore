@@ -24,7 +24,6 @@ speed-measure-plugin*.json
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -52,9 +51,6 @@ backend/.wwebjs_cache
 # Environment variables - NEVER commit these
 backend/.env
 frontend/.env
-.env
-.env.local
-.env.production
 node_modules/
 dist/
 #amplify
@@ -72,3 +68,7 @@ amplifyconfiguration.json
 amplify-build-config.json
 amplify-gradle-config.json
 amplifyxc.config
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

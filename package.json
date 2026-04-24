@@ -1,26 +1,26 @@
 {
-    "name": "invoice-generator",
-    "version": "1.0.0",
-    "description": "Invoice Generator Application",
-    "main": "index.js",
-    "scripts": {
-        "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:whatsapp\"",
-        "dev:backend": "cd backend && npm run dev",
-        "dev:frontend": "cd frontend && npm run dev",
-        "dev:whatsapp": "concurrently \"cd whatsapp-service && npm run dev\" \"cd whatsapp-service && npm run tunnel\"",
-        "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
-        "start:backend": "cd backend && NODE_ENV=production npm start",
-        "start:frontend": "cd frontend && npm run preview",
-        "build": "cd frontend && npm run build",
-        "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../whatsapp-service && npm install"
-    },
-    "keywords": [],
-    "author": "",
-    "license": "ISC",
-    "devDependencies": {
-        "concurrently": "^9.2.1"
-    },
-    "dependencies": {
-        "wwebjs-mongo": "^1.1.0"
-    }
+  "name": "invoice-generator",
+  "version": "1.0.0",
+  "description": "Invoice Generator Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node init && concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:whatsapp\"",
+    "dev:backend": "node init && cd backend && npm run dev",
+    "dev:frontend": "node init && cd frontend && npm run dev",
+    "dev:whatsapp": "node init && cd whatsapp-service && npm run dev",
+    "start": "node init && concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "node init && cd backend && NODE_ENV=production npm start",
+    "start:frontend": "node init && cd frontend && npm run preview",
+    "build": "node init && cd frontend && npm run build",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../whatsapp-service && npm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "wwebjs-mongo": "^1.1.0"
+  }
 }
